@@ -81,6 +81,18 @@ The recovery workflow successfully demonstrated:
 - Increased visibility into operational failures.
 - Automated recovery from temporary service interruptions.
 - Improved process traceability.
+  
+## Setup and Security
+
+The published workflow files contain no personal credentials, private spreadsheet IDs, or personal email addresses.
+
+To run these workflows:
+
+1. Import both JSON files into n8n.
+2. Configure your Google Sheets and Gmail credentials.
+3. Configure your spreadsheet and matching column headers.
+4. Replace the placeholder email address.
+5. Test both workflows before activating them.
 
 ## Project Status
 
